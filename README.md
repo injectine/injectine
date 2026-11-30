@@ -19,16 +19,60 @@ regarding "vibecoded" issues:
 
 --->
 
+<!-- main markdown -->
 <div align="center">
-    im remaking this thanks bro :]
-    <br> <a href="https://tranz.atabook.org">ata</a> <a href="https://medici.straw.page">strawpage</a> <a href="https://pronouns.cc/@tranz">pronouns.cc</a>
-    <br> <img width="300" src="https://github.com/user-attachments/assets/13883bc5-c6c4-446a-b9a3-25a76b7cf96c" title="Found me!" />
+    <table>
+        <tr>
+            <!-- s: 
+            by leaving no space, no nothing on <tr> tag (example: this one), 
+            you can get these zebra-stripes that github automatically applies
+            leave these text as long as there is '<!--' wont affect or break it -->
+        </tr>
+        <td>
+            <p align="center">
+                <img width="450" src="https://github.com/user-attachments/assets/b1ddb836-1439-4b06-9e63-61aa95c452f8" />
+            </p>
+        </td>
+        <tr>
+            <!-- s:
+            this one as an example too! (' ᐜ ' ꩜ )
+            you can use '<!--' to not get confused with the markdown
+            - and to flag which part is <tr> and which is <td> tag 
+            -->
+        </tr>
+        <td>
+            <p align="center">
+                <img width="60" src="https://github.com/user-attachments/assets/f0144ac5-923e-4ed4-a010-93d4aac0c62e" />
+                <img width="60" src="https://github.com/user-attachments/assets/2d0c5b10-743f-42da-bf1e-ca3af3486bef" />
+                <br>
+                <br> ${\color{#565353}{\textsf{Out of the}}}$ ${\color{#f59656}{\textsf{way, it's a}}}$ ${\color{#f9e7ad}{\textsf{busy day}}}$
+                <br> ${\color{#565353}{\textsf{I've got}}}$ ${\color{#f59656}{\textsf{things on}}}$ ${\color{#f9e7ad}{\textsf{my mind}}}$
+            </p>
+            <!-- its more likely simple if you separate it -->
+            <p align="center">
+                <br> <img width="300" src="https://github.com/user-attachments/assets/390087cc-7c44-43a9-8312-efde041b96a3" align="right" title="#liamon" />
+            </p>
+        </td>
+        <tr>
+             <!-- s:
+            this one as an example too! (' ᐜ ' ꩜ )
+            you can use '<!--' to not get confused with the markdown
+            - and to flag which part is <tr> and which is <td> tag 
+            -->
+        </tr>
+        <td>
+            <p align="center">
+                <img width="450" src="https://github.com/user-attachments/assets/dd4fa8d4-a1f4-45f8-8866-bad672f51f35" />
+            </p>
+        </td>
+</table>
 </div>
-<br>
-<br>
-<br>
+
 <div align="center">
-    + please dont copy my bullshit and this does not means you can copy my hiding skins without permission or consent
-    <br> <img width="505" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
-    <br> my frame rate is also cheeks plz
-</div>
+    <details>
+        <summary>
+        </summary>
+        plz dont copy my skin even if its my hiding skins without permission or consent
+        <br> i ppreciate that you like my skin but get creative and make your own
+        <br> <img width="505" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
+    </details>
