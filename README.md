@@ -53,6 +53,7 @@ regarding "vibecoded" issues:
             </p>
             <p align="center">
                 <img width="300" src="https://github.com/user-attachments/assets/390087cc-7c44-43a9-8312-efde041b96a3" align="right" title="#liamon" />
+                <br> <img src="https://hits.sh/github.com/metafilibuster/metafilibuster.svg?label=%23liamon&color=f9e7ad&labelColor=ffffff&logo=inquirer" title="(' ᐜ ' ꩜ ) " align="right" />
             </p>
         </td>
         <tr>
