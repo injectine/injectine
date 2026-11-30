@@ -83,6 +83,6 @@ regarding "vibecoded" issues:
         </summary>
         plz dont copy my skin even if its my hiding skins without permission or consent
         <br> i ppreciate that you like or enjoy my skin but dont do this again at all mate
-        <br> <img width="505" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
+        <br> <img width="300" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
     </details>
 </div>
