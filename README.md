@@ -18,7 +18,6 @@ regarding "vibecoded" issues:
     - from typically blogs (example: reddit.com)
 
 --->
-
 <!-- main markdown -->
 <div align="center">
     <table>
@@ -73,7 +72,10 @@ regarding "vibecoded" issues:
 <div align="center">
     <a href="https://open.spotify.com/user/31eoartwwvi7637xugf2xowzc2d4"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31eoartwwvi7637xugf2xowzc2d4&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=f9e7ad&bar_color_cover=false" title="Spotify Embed" /></a>
 </div>
-
+<div align="center">
+    <img width="310" src="https://github.com/user-attachments/assets/a7e2e2b0-5030-4dd1-9fad-7fdbbc785ac4" />
+</div>
+<!-- miscellaneous -->
 <div align="center">
     <details>
         <summary>
