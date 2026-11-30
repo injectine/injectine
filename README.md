@@ -30,7 +30,7 @@ regarding "vibecoded" issues:
         </tr>
         <td>
             <p align="center">
-                <img width="390" src="https://github.com/user-attachments/assets/b1ddb836-1439-4b06-9e63-61aa95c452f8" />
+                <img width="375" src="https://github.com/user-attachments/assets/b1ddb836-1439-4b06-9e63-61aa95c452f8" />
             </p>
         </td>
         <tr>
@@ -64,7 +64,7 @@ regarding "vibecoded" issues:
         </tr>
         <td>
             <p align="center">
-                <img width="390" src="https://github.com/user-attachments/assets/dd4fa8d4-a1f4-45f8-8866-bad672f51f35" />
+                <img width="375" src="https://github.com/user-attachments/assets/dd4fa8d4-a1f4-45f8-8866-bad672f51f35" />
             </p>
         </td>
 </table>
