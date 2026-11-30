@@ -48,12 +48,12 @@ regarding "vibecoded" issues:
             </p>
             <!-- its more likely simple if you separate it -->
             <p align="left">
-                ${\color{#565353}{\textsf{Out of the}}}$ ${\color{#f59656}{\textsf{way, it's a}}}$ ${\color{#f9e7ad}{\textsf{busy day}}}$
-                <br> ${\color{#565353}{\textsf{I've got}}}$ ${\color{#f59656}{\textsf{things on}}}$ ${\color{#f9e7ad}{\textsf{my mind}}}$
+                ${\color{#565353}{\textsf{Out of}}}$ ${\color{#7b6a65}{\textsf{the}}}$ ${\color{#f59656}{\textsf{way, it's a}}}$ ${\color{#f9e7ad}{\textsf{busy day}}}$
+                <br> ${\color{#565353}{\textsf{I've}}}$ ${\color{#7b6a65}{\textsf{got}}}$ ${\color{#f59656}{\textsf{things on}}}$ ${\color{#f9e7ad}{\textsf{my mind}}}$
             </p>
             <p align="center">
+                <img width="300" src="https://github.com/user-attachments/assets/390087cc-7c44-43a9-8312-efde041b96a3" align="right" title="#liamon" />
                 <br>
-                <br> <img width="300" src="https://github.com/user-attachments/assets/390087cc-7c44-43a9-8312-efde041b96a3" align="right" title="#liamon" />
             </p>
         </td>
         <tr>
