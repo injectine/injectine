@@ -42,14 +42,17 @@ regarding "vibecoded" issues:
         </tr>
         <td>
             <p align="center">
-                <img width="60" src="https://github.com/user-attachments/assets/f0144ac5-923e-4ed4-a010-93d4aac0c62e" />
-                <img width="60" src="https://github.com/user-attachments/assets/2d0c5b10-743f-42da-bf1e-ca3af3486bef" />
+                <img width="100" src="https://github.com/user-attachments/assets/f0144ac5-923e-4ed4-a010-93d4aac0c62e" />
+                <img width="81" src="https://github.com/user-attachments/assets/2d0c5b10-743f-42da-bf1e-ca3af3486bef" />
                 <br>
-                <br> ${\color{#565353}{\textsf{Out of the}}}$ ${\color{#f59656}{\textsf{way, it's a}}}$ ${\color{#f9e7ad}{\textsf{busy day}}}$
-                <br> ${\color{#565353}{\textsf{I've got}}}$ ${\color{#f59656}{\textsf{things on}}}$ ${\color{#f9e7ad}{\textsf{my mind}}}$
             </p>
             <!-- its more likely simple if you separate it -->
+            <p align="left">
+                ${\color{#565353}{\textsf{Out of the}}}$ ${\color{#f59656}{\textsf{way, it's a}}}$ ${\color{#f9e7ad}{\textsf{busy day}}}$
+                <br> ${\color{#565353}{\textsf{I've got}}}$ ${\color{#f59656}{\textsf{things on}}}$ ${\color{#f9e7ad}{\textsf{my mind}}}$
+            </p>
             <p align="center">
+                <br>
                 <br> <img width="300" src="https://github.com/user-attachments/assets/390087cc-7c44-43a9-8312-efde041b96a3" align="right" title="#liamon" />
             </p>
         </td>
@@ -67,6 +70,9 @@ regarding "vibecoded" issues:
         </td>
 </table>
 </div>
+
+im going insane from doing syntaxs <br>
+<img width="480" height="270" alt="eric cartman" src="https://github.com/user-attachments/assets/3d0940da-061f-417b-8e24-88046d53d309" />
 
 <div align="center">
     <details>
