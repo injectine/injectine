@@ -73,9 +73,6 @@ regarding "vibecoded" issues:
     <a href="https://open.spotify.com/user/31eoartwwvi7637xugf2xowzc2d4"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31eoartwwvi7637xugf2xowzc2d4&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=f9e7ad&bar_color_cover=false" title="Spotify Embed" /></a>
 </div>
 
-im going insane from doing syntaxs <br>
-<img width="480" height="270" alt="eric cartman" src="https://github.com/user-attachments/assets/3d0940da-061f-417b-8e24-88046d53d309" />
-
 <div align="center">
     <details>
         <summary>
@@ -84,3 +81,4 @@ im going insane from doing syntaxs <br>
         <br> i ppreciate that you like my skin but get creative and make your own
         <br> <img width="505" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
     </details>
+</div>
