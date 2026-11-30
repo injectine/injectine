@@ -19,8 +19,11 @@ regarding "vibecoded" issues:
 
 --->
 <!-- main markdown -->
-<div align="left">
-    <table>
+<div align="center">
+    <img width="310" src="https://github.com/user-attachments/assets/a7e2e2b0-5030-4dd1-9fad-7fdbbc785ac4" align="left" />
+</div>
+<div align="center">
+    <table align="right">
         <tr>
             <!-- s: 
             by leaving no space, no nothing on <tr> tag (example: this one), 
