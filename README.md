@@ -42,7 +42,7 @@ projectmoon & gorillaz interact PLZ
         </tr>
         <td>
             <p align="center">
-                <img width="100" src="https://github.com/user-attachments/assets/f0144ac5-923e-4ed4-a010-93d4aac0c62e" />
+                <img width="80" src="https://github.com/user-attachments/assets/f0144ac5-923e-4ed4-a010-93d4aac0c62e" />
                 <img width="81" src="https://github.com/user-attachments/assets/2d0c5b10-743f-42da-bf1e-ca3af3486bef" />
                 <br>
             </p>
@@ -53,7 +53,15 @@ projectmoon & gorillaz interact PLZ
             </p>
             <p align="center">
                 <img width="300" src="https://github.com/user-attachments/assets/390087cc-7c44-43a9-8312-efde041b96a3" align="right" title="#liamon" />
-                <br> <img src="https://hits.sh/github.com/metafilibuster/metafilibuster.svg?label=%23liamon&color=f9e7ad&labelColor=ffffff&logo=inquirer" title="(' ᐜ ' ꩜ ) " align="right" />
+                <br>
+            </p>
+            <p align="right">
+                <kbd>
+                    <img src="https://hits.sh/github.com/metafilibuster/metafilibuster.svg?label=%23liamon&color=f9e7ad&labelColor=ffffff&logo=inquirer" title="(' ᐜ ' ꩜ ) " align="right" />
+                    <text align="left">
+                        <!-->　　　　　　　　　　　　 　 　　　　　　　<!-->
+                    </text>
+                </kbd>
             </p>
         </td>
         <tr>
@@ -85,7 +93,7 @@ projectmoon & gorillaz interact PLZ
         <td>
             <details>
                 <summary>
-                     　　　　　　 　　　
+                    <!--> 　　　　　　 　　　<!-->
                     ${\color{#f59656}{\textsf{about}}}$  　　　　　 　　　
                 </summary>
                 <p align="center">
@@ -100,7 +108,7 @@ projectmoon & gorillaz interact PLZ
             <br>
             <details>
                 <summary>
-                     　　　　　　　
+                    <!--> 　　　　　　　<!-->
                     ${\color{#f59656}{\textsf{syntax of shame}}}$
                 </summary>
                 <p align="center">
@@ -112,9 +120,10 @@ projectmoon & gorillaz interact PLZ
                     <br> <img width="300" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
                 </p>
             </details>
-            <kbd>
-                　　　　　　　　　　　　　　　　
-            </kbd>
+            <p align="center">
+                <kbd>
+                    <!-->　　　　　　　　　　　　　　　　　　　　　<!-->
+                </kbd>
         </td>
     </table>
 </div>
