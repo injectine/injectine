@@ -112,7 +112,9 @@ projectmoon & gorillaz interact PLZ
                     <br> <img width="300" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
                 </p>
             </details>
-            <br>
+            <kbd>
+                　　　　　　　　　　　　　　　　
+            </kbd>
         </td>
     </table>
 </div>
