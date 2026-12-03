@@ -86,4 +86,11 @@ projectmoon & gorillaz interact PLZ
         <br> i ppreciate that you like or enjoy my skin but get creative mate
         <br> <img width="300" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
     </details>
+    <br>
+    <details>
+        <summary>
+        </summary>
+        im also a big talker sometimes 👌 and 90% talk or type dry so dont complain too much abou t it
+        <br> i typically only follow friends but i do follow people i think or find cool
+    </details>
 </div>
