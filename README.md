@@ -89,8 +89,10 @@ projectmoon & gorillaz interact PLZ
                     ${\color{#f59656}{\textsf{about}}}$  　　　　 　　　
                 </summary>
                 im also a big talker sometimes
-                <br> 👌 and 90% talk or type dry so dont complain too much abou t it
-                <br> i typically only follow friends but i do follow people i think or find cool
+                <br> 👌 and 90% talk or type dry
+                <br> so dont complain too much abou t it
+                <br> i typically only follow friends but
+                <br> i do follow people i think or find cool
             </details>
             <br>
             <details>
@@ -98,8 +100,10 @@ projectmoon & gorillaz interact PLZ
                      　　　　　
                     ${\color{#f59656}{\textsf{syntax of shame}}}$
                 </summary>
-                plz dont copy my skin even if its my hiding skins without consent
-                <br> i ppreciate that you like or enjoy my skin but get creative mate
+                plz dont copy my skin even if its
+                <br> my hiding skins without consent
+                <br> i ppreciate that you like or
+                <br> enjoy my skin but get creative mate
                 <br> <img width="300" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
             </details>
         </td>
