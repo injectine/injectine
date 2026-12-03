@@ -42,8 +42,8 @@ projectmoon & gorillaz interact PLZ
         </tr>
         <td>
             <p align="center">
-                <img width="80" src="https://github.com/user-attachments/assets/f0144ac5-923e-4ed4-a010-93d4aac0c62e" />
-                <img width="81" src="https://github.com/user-attachments/assets/2d0c5b10-743f-42da-bf1e-ca3af3486bef" />
+                <img width="84" src="https://github.com/user-attachments/assets/f0144ac5-923e-4ed4-a010-93d4aac0c62e" />
+                <img width="68" src="https://github.com/user-attachments/assets/2d0c5b10-743f-42da-bf1e-ca3af3486bef" />
                 <br>
             </p>
             <!-- its more likely simple if you separate it -->
