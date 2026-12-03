@@ -100,12 +100,14 @@ projectmoon & gorillaz interact PLZ
                      　　　　　　　
                     ${\color{#f59656}{\textsf{syntax of shame}}}$
                 </summary>
-                plz dont copy my skin even if its
-                <br> my hiding skins without consent
-                <br>
-                <br> i ppreciate that you like or
-                <br> enjoy my skin but get creative mate
-                <br> <img width="300" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
+                <p align="center">
+                    plz dont copy my skin even if its
+                    <br> my hiding skins without consent
+                    <br>
+                    <br> i ppreciate that you like or
+                    <br> enjoy my skin but get creative mate
+                    <br> <img width="300" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
+                </p>
             </details>
         </td>
     </table>
