@@ -86,7 +86,7 @@ projectmoon & gorillaz interact PLZ
             <details>
                 <summary>
                      　　　　　　 　　　
-                    ${\color{#f59656}{\textsf{about}}}$  　　　　 　　　
+                    ${\color{#f59656}{\textsf{about}}}$  　　　　　 　　　
                 </summary>
                 im also a big talker sometimes
                 <br> 👌 and 90% talk or type dry
