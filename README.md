@@ -88,11 +88,14 @@ projectmoon & gorillaz interact PLZ
                      　　　　　　 　　　
                     ${\color{#f59656}{\textsf{about}}}$  　　　　　 　　　
                 </summary>
-                im also a big talker sometimes
-                <br> 👌 and 90% talk or type dry
-                <br> so dont complain too much abou t it
-                <br> i typically only follow friends but
-                <br> i do follow people i think or find cool
+                <p align="center">
+                    im also a big talker sometimes
+                    <br> 👌 and 90% talk or type dry
+                    <br>
+                    <br> so dont complain too much abou t it
+                    <br> i typically only follow friends but
+                    <br> i do follow people i think or find cool
+                </p>
             </details>
             <br>
             <details>
@@ -109,6 +112,7 @@ projectmoon & gorillaz interact PLZ
                     <br> <img width="300" alt="Screenshot 2026-11-29 170059" src="https://github.com/user-attachments/assets/31e84344-d0bf-400d-9a63-5abd8aac21b6" />
                 </p>
             </details>
+            <br>
         </td>
     </table>
 </div>
