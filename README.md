@@ -85,7 +85,7 @@ projectmoon & gorillaz interact PLZ
         <td>
             <details>
                 <summary>
-                     　　　　 　　　
+                     　　　　　　 　　　
                     ${\color{#f59656}{\textsf{about}}}$  　　　　 　　　
                 </summary>
                 im also a big talker sometimes
@@ -97,7 +97,7 @@ projectmoon & gorillaz interact PLZ
             <br>
             <details>
                 <summary>
-                     　　　　　
+                     　　　　　　　
                     ${\color{#f59656}{\textsf{syntax of shame}}}$
                 </summary>
                 plz dont copy my skin even if its
