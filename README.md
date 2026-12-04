@@ -42,6 +42,11 @@ projectmoon & gorillaz interact PLZ
         </tr>
         <td>
             <p align="center">
+                <kbd>
+                    <!-->　　　　 　　　　　　　　　　　　　　　　　　  　 　　　　 　　　<!-->
+                </kbd>
+            </p>
+            <p align="center">
                 <img width="84" src="https://github.com/user-attachments/assets/f0144ac5-923e-4ed4-a010-93d4aac0c62e" />
                 <img width="68" src="https://github.com/user-attachments/assets/2d0c5b10-743f-42da-bf1e-ca3af3486bef" />
                 <br>
@@ -59,7 +64,7 @@ projectmoon & gorillaz interact PLZ
                 <kbd>
                     <img src="https://hits.sh/github.com/metafilibuster/metafilibuster.svg?label=%23liamon&color=f9e7ad&labelColor=ffffff&logo=inquirer" title="(' ᐜ ' ꩜ ) " align="right" />
                     <text align="left">
-                        <!-->　　　　　　　　　　　　 　 　　　　　　　<!-->
+                        <!-->　　　　　　　　　　　　 　 　　　　　　 　<!-->
                     </text>
                 </kbd>
             </p>
