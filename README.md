@@ -5,12 +5,17 @@
     <img src="https://hits.sh/github.com/metafilibuster/metafilibuster.svg?label=Travelling%20Without%20Moving&color=f8eb00&labelColor=f8eb00&logo=internetarchive" title="(' ᐜ ' ꩜ )" />
     <br> <br>
 </div>
-<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
+<details>
+    <summary></summary>
+    i only follow typically friends and people i think r cool
+</details>
 <details>
     <summary></summary>
     sprout sprout i want sprout
     <br> sprout sprout sprouti want the sprout
     <br> <img width="548" src="https://github.com/user-attachments/assets/c7b90418-d7a1-4ae2-b62a-b8a80c47eb35" />
+    <h3> IGNORE ME IN TRENCHES </h3>
 </details>
     <!--
     <img width="68" src="https://github.com/user-attachments/assets/cda39ee5-ea64-4820-9ec3-f774dcb915aa" />
