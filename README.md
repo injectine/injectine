@@ -11,7 +11,7 @@ titled as fate larp god and larp final boss. by no one. i think. appreciate me.
     <sub><sup>guys i dont actually</sup></sub> larp <sub><sup>dandys world</sup></sub> :(
     <br> im just bloody (excuse THE PUN) poor on the game x
     <br> <img width="440" src="https://github.com/user-attachments/assets/0e1347b5-358d-4608-a98e-aed29907161d" align="left" />
-    <br><br><br><br><br><br><br><br><br><br><br><br>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
     <details>
         <summary></summary>
         i only follow typically friends and people i think r cool
