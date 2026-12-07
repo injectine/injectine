@@ -1,10 +1,17 @@
 <sub><sup>guys i dont actually</sup></sub> larp <sub><sup>dandys world</sup></sub> :(
 <br> im just bloody (excuse THE PUN) poor on the game x
-<br> <img width="440" src="https://github.com/user-attachments/assets/0e1347b5-358d-4608-a98e-aed29907161d" />
+<br> <img width="440" src="https://github.com/user-attachments/assets/0e1347b5-358d-4608-a98e-aed29907161d" align="left" />
 <div align="center">
     <img src="https://hits.sh/github.com/metafilibuster/metafilibuster.svg?label=Travelling%20Without%20Moving&color=f8eb00&labelColor=f8eb00&logo=internetarchive" title="(' ᐜ ' ꩜ )" />
     <br> <br>
 </div>
+<br><br><br><br><br><br><br><br><br><br>
+<details>
+    <summary></summary>
+    sprout sprout i want sprout
+    <br> sprout sprout sprouti want the sprout
+    <br> <img width="548" src="https://github.com/user-attachments/assets/c7b90418-d7a1-4ae2-b62a-b8a80c47eb35" />
+</details>
     <!--
     <img width="68" src="https://github.com/user-attachments/assets/cda39ee5-ea64-4820-9ec3-f774dcb915aa" />
 </div>
