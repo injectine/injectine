@@ -1,5 +1,6 @@
 titled as fate larp god and larp final boss. by no one. i think. appreciate me.
 <br> <img width="324" src="https://github.com/user-attachments/assets/331abd67-0c20-4cd2-9a2e-bb81fb3d40a8" />
+<br> merry christmas too i hope we all have a bad day and i jinx everyone and me, myself, and i
 <div align="center">
     <img src="https://hits.sh/github.com/metafilibuster/metafilibuster.svg?label=Travelling%20Without%20Moving&color=f8eb00&labelColor=f8eb00&logo=internetarchive" title="(' ᐜ ' ꩜ )" />
 </div>
