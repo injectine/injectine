@@ -1,4 +1,5 @@
 titled as fate larp god and larp final boss. by no one. i think. appreciate me.
+<br> also titled as gorillaz biggest fan <sub><sup>(im broke to even afford a merch)</sup></sub> by no one too :-)
 <br> <img width="324" src="https://github.com/user-attachments/assets/331abd67-0c20-4cd2-9a2e-bb81fb3d40a8" />
 <br> merry christmas too i hope we all have a bad day and i jinx everyone and me, myself, and i
 <div align="center">
