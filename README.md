@@ -1,3 +1,26 @@
+hey mate
+<br> im not asking for mercy about my laptop or whatsoever but
+<div align="right">
+    <br> <sub><sup>lets just say</sup></sub> i wont be much active on pony town until i get my laptop repaired
+</div>
+<div align="center">
+    <h3>
+        you can see...
+    </h3>
+</div>
+my laptop is currently is in its worst state so far aside from 0x0F
+<br> <img src="https://github.com/user-attachments/assets/2150f060-0f6a-4522-9175-04b75a0e2161" />
+<div align="right">
+    and like ouch
+    <br> <br>
+    <sub>
+        <sup>
+            last thing i want to mention is ...the screen is completely different compared to most laptops since it uses 16:10 ratio instead of 16:9 meaning i cant just take it to repair service in instant and needed to reach out to its original brand. i just hope i get it fixed since theres like tons of data i can lose and i didnt backed up because i wasnt aware this will happen atleast someday. doh! :(
+        </sup>
+    </sub>
+</div>
+
+<!--
 titled as fate larp god and larp final boss. by no one. i think. appreciate me.
 <br> also titled as gorillaz biggest fan <sub><sup>(im broke to even afford a merch)</sup></sub> by no one too :-)
 <br> <img width="324" src="https://github.com/user-attachments/assets/331abd67-0c20-4cd2-9a2e-bb81fb3d40a8" />
